@@ -60,6 +60,7 @@ Inspired by [awesome-python](https://awesome-python.com) and [awesome-python-che
 - [ADAPT-ECM](https://github.com/Bosahobi/ADAPT-ECM) - DRT-guided equivalent-circuit modeling software for EIS.
 - [BatteryDEV](https://github.com/BatteryDEV/AutoECM) - Machine learning-based classification of EIS.
 - [EIS-studio](https://github.com/AliAfruz/EIS-studio) - Desktop software for auditable electrochemical impedance spectroscopy analysis.
+- [EIS ECM DRT MCP](https://github.com/ZidingWang/EIS-Analysis-mcp) - Batch fitting of equivalent circuits and inversion of impedance spectra to extract distributions of relaxation times.
 
 ## Cyclic Voltammetry
 
@@ -104,6 +105,7 @@ Inspired by [awesome-python](https://awesome-python.com) and [awesome-python-che
 
 - [Battery Evaluation and Early Prediction (BEEP)](https://github.com/tri-amdd/beep) - Platform for battery evaluation, feature extraction and early cycle-life prediction.
 - [Battery AgeiNg ANalysis and EStimation (BANANES)](https://gitlab.com/dattes/bananes) - A collection of tools to get ageing models from experiments.
+- [Dual Water Tank MCP](https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp) - Fit a dual-water-tank model to full-cell voltage–capacity curves to analyze lithium-ion battery aging.
 
 ### Simulation
 
